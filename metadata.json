@@ -1,6 +1,6 @@
 {
-  "name": "Hi App",
-  "description": "A simple minimal app that says hi.",
+  "name": "LunaLyrics",
+  "description": "AI auto lyrics studio: upload audio or video, pull official lyrics, sync every word with Gemini, preview with effects and export lyric videos, LRC and SRT.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
