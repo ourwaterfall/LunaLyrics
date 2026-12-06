@@ -1,0 +1,6 @@
+{
+  "name": "Hi App",
+  "description": "A simple minimal app that says hi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
